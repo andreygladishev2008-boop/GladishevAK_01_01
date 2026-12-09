@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Chats</string>
+
+    <!-- Экран 1: авторизация -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Fill in your email and password to continue</string>
+    <string name="email_address">Email Address</string>
+    <string name="email_hint">**********@mail.com</string>
+    <string name="password">Password</string>
+    <string name="password_hint">**********</string>
+    <string name="remember_password">Remember password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="log_in">Log in</string>
+    <string name="sign_up_line">Already have an account? <font color="#0A66C2"><b>Sign Up</b></font></string>
+    <string name="or_log_in_using">or log in using</string>
+    <string name="google_g">G</string>
+    <string name="toggle_password">Показать или скрыть пароль</string>
+    <string name="forgot_password_toast">Функция восстановления пароля недоступна</string>
+
+    <!-- Экран 2: список чатов -->
+    <string name="chats">Chats</string>
+    <string name="search_hint">Search for a contact</string>
+    <string name="back">Назад</string>
+    <string name="avatar">Аватар</string>
+
+    <!-- Экран 3: карточка контакта -->
+    <string name="online">online</string>
+    <string name="last_message">Last message</string>
+    <string name="notifications">Notifications</string>
+    <string name="no_unread_messages">Нет новых сообщений</string>
+    <string name="contact_selected_hint">Информация о контакте перенесена из списка Chats</string>
+
+    <!-- Диалоги -->
+    <string name="enter_login_password">Введите логин и пароль</string>
+    <string name="wrong_login_password">Неверный логин или пароль</string>
+    <string name="ok">OK</string>
+
+    <plurals name="unread_messages">
+        <item quantity="one">%d непрочитанное сообщение</item>
+        <item quantity="few">%d непрочитанных сообщения</item>
+        <item quantity="many">%d непрочитанных сообщений</item>
+        <item quantity="other">%d непрочитанных сообщений</item>
+    </plurals>
+</resources>

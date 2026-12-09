@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Белый пузырь чата в стиле логотипа с первого экрана -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M38,32H70A12,12 0 0 1 82,44V58A12,12 0 0 1 70,70H52L38,84L38,70A12,12 0 0 1 26,58V44A12,12 0 0 1 38,32Z" />
+    <!-- Три точки внутри пузыря -->
+    <path
+        android:fillColor="@color/logo_orange"
+        android:pathData="M44,51m-3.2,0a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0" />
+    <path
+        android:fillColor="@color/logo_orange"
+        android:pathData="M54,51m-3.2,0a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0" />
+    <path
+        android:fillColor="@color/logo_orange"
+        android:pathData="M64,51m-3.2,0a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0" />
+</vector>

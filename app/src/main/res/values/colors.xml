@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_blue">#0A66C2</color>
+    <color name="text_primary">#111114</color>
+    <color name="text_secondary">#8A8A8E</color>
+    <color name="input_border">#C7C7CC</color>
+    <color name="search_bg">#D9D9DE</color>
+    <color name="search_hint">#8E8E93</color>
+    <color name="button_grey">#A9A9AE</color>
+    <color name="card_border">#D5D5DA</color>
+    <color name="divider">#E5E5EA</color>
+    <color name="hint">#A5A5AA</color>
+    <color name="checkbox">#6E6E73</color>
+    <color name="avatar_default">#7C8B91</color>
+    <color name="logo_orange">#F5A623</color>
+</resources>
