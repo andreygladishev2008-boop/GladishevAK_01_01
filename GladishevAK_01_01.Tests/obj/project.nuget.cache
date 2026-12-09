@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LyKxCvNMYj+EoCAvnexbt3RyKrD4b66M5b/aCh+Omo3M/fW51g8jetXci4MhvfnrAhwRGWqPdzIyg59B3bc0bw==",
+  "success": true,
+  "projectFilePath": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01.Tests\\GladishevAK_01_01.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\305-9\\.nuget\\packages\\mstest.testadapter\\2.2.3\\mstest.testadapter.2.2.3.nupkg.sha512",
+    "C:\\Users\\305-9\\.nuget\\packages\\mstest.testframework\\2.2.3\\mstest.testframework.2.2.3.nupkg.sha512"
+  ],
+  "logs": []
+}

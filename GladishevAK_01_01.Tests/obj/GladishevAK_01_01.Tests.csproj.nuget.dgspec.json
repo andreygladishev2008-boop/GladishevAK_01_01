@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01.Tests\\GladishevAK_01_01.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01.Tests\\GladishevAK_01_01.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01.Tests\\GladishevAK_01_01.Tests.csproj",
+        "projectName": "GladishevAK_01_01.Tests",
+        "projectPath": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01.Tests\\GladishevAK_01_01.Tests.csproj",
+        "packagesPath": "C:\\Users\\305-9\\.nuget\\packages\\",
+        "outputPath": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\305-9\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01\\GladishevAK_01_01.csproj": {
+                "projectPath": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01\\GladishevAK_01_01.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "dependencies": {
+            "MSTest.TestAdapter": {
+              "target": "Package",
+              "version": "[2.2.3, )"
+            },
+            "MSTest.TestFramework": {
+              "target": "Package",
+              "version": "[2.2.3, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    },
+    "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01\\GladishevAK_01_01.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01\\GladishevAK_01_01.csproj",
+        "projectName": "GladishevAK_01_01",
+        "projectPath": "C:\\ГладышевПР_21\\GladishevAK_01_01\\GladishevAK_01_01\\GladishevAK_01_01.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    }
+  }
+}
